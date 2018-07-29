@@ -7,3 +7,4 @@ This tool lets you describe package manifests in a way that is abstract to whate
 # More Info
 
 * [[Metabuild flowchart]]
+* [[Specifications]]
