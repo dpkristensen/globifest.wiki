@@ -1,4 +1,4 @@
-**Development Stage:** Design
+**Development Stage:** Prototype
 
 # Globbing Package Manifest Builder
 
